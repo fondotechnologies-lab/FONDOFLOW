@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sign In | FONDO Flow</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #14213d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-bottom: 1px solid #e8edf5;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #14213d;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #3568f5;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #3568f5;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 18px;
+}
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 15px 50px rgba(20,33,61,.06);
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge {
+    display: inline-block;
+    background: #edf2ff;
+    color: #3568f5;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.heading h1 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #758198;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce3ef;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: .2s;
+}
+
+input:focus {
+    border-color: #3568f5;
+    box-shadow: 0 0 0 3px rgba(53,104,245,.1);
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 65px;
+}
+
+.toggle {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #3568f5;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 25px;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #758198;
+    font-weight: 400;
+}
+
+.remember input {
+    width: 15px;
+    height: 15px;
+}
+
+.options a {
+    color: #3568f5;
+    text-decoration: none;
+}
+
+.submit {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3568f5;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.submit:hover {
+    background: #2453d6;
+    transform: translateY(-2px);
+}
+
+.message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.bottom {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #758198;
+}
+
+.bottom a {
+    color: #3568f5;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #8a95a8;
+    font-size: 12px;
+}
+
+footer a {
+    color: #758198;
+    text-decoration: none;
+    margin: 0 7px;
+}
+
+@media(max-width:480px) {
+    nav {
+        padding: 0 5%;
+    }
+
+    .card {
+        padding: 28px 21px;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html" class="logo">
+        FONDO<span>-TECH</span>
+    </a>
+
+    <a href="signup.html" class="nav-link">
+        Create account
+    </a>
+</nav>
+
+<main>
+
+<div class="card">
+
+    <span class="badge">FONDO FLOW WORKSPACE</span>
+
+    <div class="heading">
+        <h1>Welcome back</h1>
+        <p>
+            Sign in to your account and continue managing
+            your business with FONDO Flow.
+        </p>
+    </div>
+
+    <form id="loginForm">
+
+        <div class="form-group">
+            <label for="email">Business email</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="name@company.com"
+                autocomplete="email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="toggle"
+                    onclick="togglePassword()"
+                >Show</button>
+
+            </div>
+        </div>
+
+        <div class="options">
+
+            <label class="remember">
+                <input type="checkbox" id="remember">
+                Remember me
+            </label>
+
+            <a href="#" onclick="forgotPassword(event)">
+                Forgot password?
+            </a>
+
+        </div>
+
+        <button type="submit" class="submit">
+            Sign In
+        </button>
+
+        <p class="message" id="message" role="status"></p>
+
+    </form>
+
+    <div class="bottom">
+        New to FONDO Flow?
+        <a href="signup.html">Create an account</a>
+    </div>
+
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 FONDO-TECH. All rights reserved.</p>
+    <br>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+</footer>
+
+<script>
+function togglePassword() {
+    const field = document.getElementById("password");
+    const button = document.querySelector(".toggle");
+
+    if (field.type === "password") {
+        field.type = "text";
+        button.textContent = "Hide";
+    } else {
+        field.type = "password";
+        button.textContent = "Show";
+    }
+}
+
+function forgotPassword(event) {
+    event.preventDefault();
+
+    const message = document.getElementById("message");
+
+    message.style.color = "#3568f5";
+    message.textContent =
+        "Password recovery will be available when authentication is connected.";
+}
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const message = document.getElementById("message");
+
+    message.style.color = "#3568f5";
+    message.textContent =
+        "Login authentication is not connected yet.";
+});
+</script>
+
+</body>
+</html>
