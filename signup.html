@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account | FONDO Flow</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #17233d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: white;
+    border-bottom: 1px solid #edf0f6;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+    color: #17233d;
+}
+
+.logo span {
+    color: #3568f5;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #3568f5;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 470px;
+    background: white;
+    padding: 42px;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px rgba(20, 35, 65, 0.07);
+    animation: appear .6s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge {
+    display: inline-block;
+    background: #edf2ff;
+    color: #3568f5;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: #78849a;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+input {
+    width: 100%;
+    height: 49px;
+    border: 1px solid #e1e6ef;
+    border-radius: 9px;
+    padding: 0 14px;
+    font-size: 14px;
+    outline: none;
+    transition: .2s;
+    background: #fff;
+}
+
+input:focus {
+    border-color: #3568f5;
+    box-shadow: 0 0 0 3px rgba(53, 104, 245, .10);
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 65px;
+}
+
+.show-password {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #3568f5;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.terms input {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    accent-color: #3568f5;
+}
+
+.terms label {
+    font-size: 12px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #78849a;
+}
+
+.terms a {
+    color: #3568f5;
+    text-decoration: none;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 51px;
+    border: none;
+    border-radius: 9px;
+    background: #3568f5;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.submit-btn:hover {
+    background: #2453d4;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(53, 104, 245, .2);
+}
+
+.message {
+    display: none;
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.bottom-text {
+    text-align: center;
+    font-size: 13px;
+    color: #78849a;
+    margin-top: 25px;
+}
+
+.bottom-text a {
+    color: #3568f5;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    font-size: 12px;
+    color: #929caf;
+    border-top: 1px solid #edf0f6;
+}
+
+@media(max-width: 500px) {
+    .navbar {
+        padding: 0 6%;
+    }
+
+    .container {
+        padding: 30px 23px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        FONDO <span>Flow</span>
+    </a>
+
+    <a href="login.html" class="nav-link">
+        Sign in
+    </a>
+</header>
+
+<main>
+
+<div class="container">
+
+    <div class="badge">WELCOME TO FONDO FLOW</div>
+
+    <h1>Create your account</h1>
+
+    <p class="subtitle">
+        Bring your business operations together.
+        Create your FONDO Flow account to get started.
+    </p>
+
+    <form id="signupForm">
+
+        <div class="form-group">
+            <label for="fullname">Full name</label>
+            <input
+                type="text"
+                id="fullname"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="business">Business name</label>
+            <input
+                type="text"
+                id="business"
+                placeholder="Enter your business name"
+                autocomplete="organization"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Business email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="you@company.com"
+                autocomplete="email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="show-password"
+                    onclick="togglePassword('password', this)"
+                >
+                    Show
+                </button>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="confirmPassword">Confirm password</label>
+
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="show-password"
+                    onclick="togglePassword('confirmPassword', this)"
+                >
+                    Show
+                </button>
+            </div>
+        </div>
+
+        <div class="terms">
+            <input type="checkbox" id="agree" required>
+
+            <label for="agree">
+                I agree to the
+                <a href="terms.html">Terms and Conditions</a>
+                and
+                <a href="privacy.html">Privacy Policy</a>.
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Create Account
+        </button>
+
+        <div class="message" id="message"></div>
+
+    </form>
+
+    <div class="bottom-text">
+        Already have an account?
+        <a href="login.html">Sign in</a>
+    </div>
+
+</div>
+
+</main>
+
+<footer>
+    © 2026 FONDO-TECH. All rights reserved.
+</footer>
+
+<script>
+function togglePassword(id, button) {
+    const input = document.getElementById(id);
+
+    if (input.type === "password") {
+        input.type = "text";
+        button.textContent = "Hide";
+    } else {
+        input.type = "password";
+        button.textContent = "Show";
+    }
+}
+
+document.getElementById("signupForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+    const message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    if (password.length < 8) {
+        message.style.background = "#fff0f0";
+        message.style.color = "#d93025";
+        message.textContent = "Your password must contain at least 8 characters.";
+        return;
+    }
+
+    if (password !== confirmPassword) {
+        message.style.background = "#fff0f0";
+        message.style.color = "#d93025";
+        message.textContent = "Your passwords do not match.";
+        return;
+    }
+
+    message.style.background = "#fff7e6";
+    message.style.color = "#946200";
+    message.textContent =
+        "Your information is valid. Account registration is not connected yet.";
+});
+</script>
+
+</body>
+</html>
